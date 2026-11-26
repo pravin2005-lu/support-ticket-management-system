@@ -1,0 +1,2 @@
+-- Optional sample user/ticket records should be created through the application.
+-- Create the administrator securely with: cd backend && npm run seed:admin
